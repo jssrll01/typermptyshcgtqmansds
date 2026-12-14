@@ -1,0 +1,27 @@
+:root{
+  --font-display:'Sora',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --font-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --dn:1;
+  --s-1:calc(4px*var(--dn));--s-2:calc(8px*var(--dn));--s-3:calc(12px*var(--dn));--s-4:calc(16px*var(--dn));
+  --s-5:calc(24px*var(--dn));--s-6:calc(32px*var(--dn));--s-7:calc(48px*var(--dn));--s-8:calc(64px*var(--dn));
+  --r-1:6px;--r-2:10px;--r-3:14px;--r-4:20px;--r-pill:999px;
+  --sh-1:0 1px 2px rgba(0,0,0,.4);--sh-2:0 6px 18px rgba(0,0,0,.35);--sh-3:0 16px 40px rgba(0,0,0,.5);
+  --ease:cubic-bezier(.2,.8,.2,1);--ease-spring:cubic-bezier(.34,1.56,.64,1);
+  --dur-1:120ms;--dur-2:220ms;--dur-3:380ms;
+  --bg-0:#070b10;--bg-1:#0c1219;--bg-2:#121b25;--bg-3:#1a2733;
+  --line:rgba(255,255,255,.07);--line-2:rgba(255,255,255,.13);
+  --text:#e9f2f8;--text-2:#97a8b7;--text-3:#62758a;
+  --accent:#22d3ee;--accent-2:#06b6d4;--accent-soft:rgba(34,211,238,.12);--accent-line:rgba(34,211,238,.35);--on-accent:#04161b;
+  --ok:#34d399;--warn:#fbbf24;--err:#f87171;
+  --gold:#f5c451;--silver:#c5cfd9;--bronze:#d38d5f;--tier-blue:#5b8cff;--tier-purple:#a78bfa;
+  --typing-size:24px;--caret-ms:90ms;--nav-h:64px;
+  --sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);
+  --sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px);
+}
+[data-theme="graphite"]{--bg-0:#0b0c0e;--bg-1:#131518;--bg-2:#1a1d21;--bg-3:#23272c}
+[data-theme="abyss"]{--bg-0:#000;--bg-1:#06090c;--bg-2:#0d1218;--bg-3:#151c24}
+[data-intensity="soft"]{--accent:#5fc4d4;--accent-2:#3aa9bb;--accent-soft:rgba(95,196,212,.1);--accent-line:rgba(95,196,212,.3)}
+[data-intensity="vivid"]{--accent:#00e5ff;--accent-2:#00c8e6;--accent-soft:rgba(0,229,255,.16);--accent-line:rgba(0,229,255,.45)}
+[data-density="compact"]{--dn:.82}
+[data-density="spacious"]{--dn:1.18}
+[data-motion="reduced"]{--dur-1:60ms;--dur-2:90ms;--dur-3:120ms}
